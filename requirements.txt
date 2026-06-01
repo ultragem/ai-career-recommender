@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+spacy
+sentence-transformers
+scikit-learn
+nltk
+sqlalchemy
+anthropic

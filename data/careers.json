@@ -1,0 +1,229 @@
+{
+  "careers": [
+    {
+      "id": 1,
+      "title": "Software Engineer",
+      "description": "Designs, develops, and maintains software systems and applications. Works with programming languages, algorithms, and data structures to solve complex problems.",
+      "skills": ["programming", "problem solving", "algorithms", "data structures", "software development", "debugging", "version control"],
+      "traits": ["analytical", "logical", "detail-oriented", "patient", "collaborative"],
+      "education": ["computer science", "software engineering", "information technology"],
+      "categories": ["technology", "engineering"]
+    },
+    {
+      "id": 2,
+      "title": "Data Scientist",
+      "description": "Analyses large datasets to extract insights and build predictive models. Combines statistics, programming, and domain knowledge to solve data-driven problems.",
+      "skills": ["statistics", "machine learning", "python", "data analysis", "data visualization", "SQL", "research"],
+      "traits": ["curious", "analytical", "detail-oriented", "creative", "systematic"],
+      "education": ["statistics", "mathematics", "computer science", "data science"],
+      "categories": ["technology", "research"]
+    },
+    {
+      "id": 3,
+      "title": "Medical Doctor",
+      "description": "Diagnoses and treats illnesses, injuries, and medical conditions. Works directly with patients to promote health and wellbeing through medical expertise.",
+      "skills": ["diagnosis", "patient care", "medical knowledge", "critical thinking", "communication", "empathy"],
+      "traits": ["compassionate", "dedicated", "calm under pressure", "detail-oriented", "empathetic"],
+      "education": ["medicine", "biology", "health sciences"],
+      "categories": ["healthcare", "science"]
+    },
+    {
+      "id": 4,
+      "title": "Lawyer",
+      "description": "Provides legal advice, represents clients in court, and interprets laws and regulations. Specialises in areas such as criminal, corporate, or civil law.",
+      "skills": ["legal research", "argumentation", "writing", "negotiation", "critical thinking", "public speaking"],
+      "traits": ["persuasive", "logical", "confident", "detail-oriented", "ethical"],
+      "education": ["law", "political science", "philosophy"],
+      "categories": ["law", "social sciences"]
+    },
+    {
+      "id": 5,
+      "title": "Graphic Designer",
+      "description": "Creates visual content to communicate messages. Uses typography, imagery, colour, and layout to design materials for print and digital media.",
+      "skills": ["design", "creativity", "typography", "Adobe Creative Suite", "branding", "visual communication"],
+      "traits": ["creative", "artistic", "imaginative", "detail-oriented", "open-minded"],
+      "education": ["graphic design", "fine arts", "visual communication"],
+      "categories": ["arts", "technology"]
+    },
+    {
+      "id": 6,
+      "title": "Civil Engineer",
+      "description": "Plans, designs, and oversees construction of infrastructure projects such as roads, bridges, and buildings. Ensures structures are safe, functional, and sustainable.",
+      "skills": ["structural analysis", "mathematics", "project management", "AutoCAD", "problem solving"],
+      "traits": ["methodical", "practical", "detail-oriented", "responsible", "collaborative"],
+      "education": ["civil engineering", "structural engineering", "construction management"],
+      "categories": ["engineering", "construction"]
+    },
+    {
+      "id": 7,
+      "title": "Teacher / Educator",
+      "description": "Educates and mentors students across various subjects and age groups. Develops lesson plans, assesses student progress, and fosters a positive learning environment.",
+      "skills": ["communication", "lesson planning", "patience", "mentoring", "classroom management", "subject expertise"],
+      "traits": ["patient", "empathetic", "inspiring", "organised", "communicative"],
+      "education": ["education", "pedagogy", "any subject specialisation"],
+      "categories": ["education", "social services"]
+    },
+    {
+      "id": 8,
+      "title": "Accountant",
+      "description": "Manages financial records, prepares tax returns, and ensures regulatory compliance. Analyses financial data to help individuals and organisations make informed decisions.",
+      "skills": ["accounting", "financial analysis", "tax preparation", "auditing", "spreadsheets", "attention to detail"],
+      "traits": ["precise", "organised", "trustworthy", "analytical", "systematic"],
+      "education": ["accounting", "finance", "economics"],
+      "categories": ["finance", "business"]
+    },
+    {
+      "id": 9,
+      "title": "Psychologist",
+      "description": "Studies human behaviour and mental processes. Provides therapy, conducts research, and helps individuals overcome psychological challenges.",
+      "skills": ["counselling", "active listening", "empathy", "research", "behavioural analysis", "communication"],
+      "traits": ["empathetic", "patient", "non-judgmental", "curious", "compassionate"],
+      "education": ["psychology", "counselling", "behavioural science"],
+      "categories": ["healthcare", "social sciences"]
+    },
+    {
+      "id": 10,
+      "title": "Marketing Manager",
+      "description": "Develops and executes marketing strategies to promote products and services. Analyses market trends, manages campaigns, and coordinates with creative and sales teams.",
+      "skills": ["marketing strategy", "communication", "data analysis", "social media", "branding", "project management"],
+      "traits": ["creative", "strategic", "outgoing", "persuasive", "adaptable"],
+      "education": ["marketing", "business administration", "communications"],
+      "categories": ["business", "communications"]
+    },
+    {
+      "id": 11,
+      "title": "Nurse",
+      "description": "Provides direct patient care, administers medications, and supports doctors in clinical settings. Acts as a key caregiver and patient advocate in healthcare environments.",
+      "skills": ["patient care", "medical knowledge", "communication", "empathy", "critical thinking", "teamwork"],
+      "traits": ["compassionate", "resilient", "attentive", "calm", "dedicated"],
+      "education": ["nursing", "health sciences", "biology"],
+      "categories": ["healthcare"]
+    },
+    {
+      "id": 12,
+      "title": "Journalist",
+      "description": "Researches, writes, and reports on news and current events. Works across print, broadcast, or digital media to inform and engage the public.",
+      "skills": ["writing", "research", "interviewing", "communication", "storytelling", "fact-checking"],
+      "traits": ["curious", "persistent", "articulate", "ethical", "observant"],
+      "education": ["journalism", "mass communication", "english"],
+      "categories": ["media", "communications"]
+    },
+    {
+      "id": 13,
+      "title": "Architect",
+      "description": "Designs buildings and structures balancing aesthetics, functionality, and safety. Works with clients, engineers, and construction teams to bring architectural visions to life.",
+      "skills": ["design", "AutoCAD", "project management", "mathematics", "creativity", "spatial thinking"],
+      "traits": ["creative", "precise", "visionary", "collaborative", "detail-oriented"],
+      "education": ["architecture", "urban planning", "design"],
+      "categories": ["engineering", "arts"]
+    },
+    {
+      "id": 14,
+      "title": "Financial Analyst",
+      "description": "Evaluates financial data to guide investment decisions and business strategy. Prepares reports, models financial scenarios, and monitors economic trends.",
+      "skills": ["financial modelling", "data analysis", "Excel", "investment analysis", "economics", "reporting"],
+      "traits": ["analytical", "detail-oriented", "strategic", "organised", "decisive"],
+      "education": ["finance", "economics", "accounting"],
+      "categories": ["finance", "business"]
+    },
+    {
+      "id": 15,
+      "title": "Environmental Scientist",
+      "description": "Studies the environment and develops solutions to environmental problems. Conducts fieldwork, analyses data, and advises on sustainability and conservation policies.",
+      "skills": ["research", "data analysis", "fieldwork", "environmental assessment", "report writing", "GIS"],
+      "traits": ["curious", "passionate", "methodical", "responsible", "collaborative"],
+      "education": ["environmental science", "biology", "geography", "ecology"],
+      "categories": ["science", "environment"]
+    },
+    {
+      "id": 16,
+      "title": "UX/UI Designer",
+      "description": "Designs user-friendly digital interfaces by combining research, psychology, and visual design. Focuses on improving user experience across websites and applications.",
+      "skills": ["user research", "wireframing", "prototyping", "Figma", "visual design", "empathy mapping"],
+      "traits": ["empathetic", "creative", "curious", "user-focused", "detail-oriented"],
+      "education": ["design", "human-computer interaction", "psychology", "computer science"],
+      "categories": ["technology", "arts"]
+    },
+    {
+      "id": 17,
+      "title": "Pharmacist",
+      "description": "Dispenses medications, advises patients on drug use, and ensures safe medication practices. Works in hospitals, retail pharmacies, or research settings.",
+      "skills": ["pharmacology", "patient counselling", "attention to detail", "chemistry", "healthcare knowledge"],
+      "traits": ["precise", "trustworthy", "communicative", "responsible", "caring"],
+      "education": ["pharmacy", "pharmaceutical sciences", "chemistry"],
+      "categories": ["healthcare", "science"]
+    },
+    {
+      "id": 18,
+      "title": "Entrepreneur",
+      "description": "Identifies business opportunities and builds ventures from the ground up. Manages all aspects of a business including strategy, operations, finance, and team leadership.",
+      "skills": ["leadership", "risk-taking", "business strategy", "networking", "financial management", "innovation"],
+      "traits": ["ambitious", "resilient", "visionary", "self-motivated", "adaptable"],
+      "education": ["business administration", "any field"],
+      "categories": ["business", "leadership"]
+    },
+    {
+      "id": 19,
+      "title": "Cybersecurity Analyst",
+      "description": "Protects computer systems and networks from cyber threats and attacks. Monitors for vulnerabilities, responds to incidents, and implements security measures.",
+      "skills": ["network security", "ethical hacking", "threat analysis", "programming", "risk assessment", "firewalls"],
+      "traits": ["vigilant", "analytical", "detail-oriented", "logical", "persistent"],
+      "education": ["cybersecurity", "computer science", "information technology"],
+      "categories": ["technology", "security"]
+    },
+    {
+      "id": 20,
+      "title": "Social Worker",
+      "description": "Supports individuals and families facing challenges such as poverty, abuse, or mental health issues. Connects clients with resources and advocates for their wellbeing.",
+      "skills": ["counselling", "empathy", "communication", "case management", "advocacy", "problem solving"],
+      "traits": ["compassionate", "patient", "non-judgmental", "resilient", "dedicated"],
+      "education": ["social work", "sociology", "psychology"],
+      "categories": ["social services", "healthcare"]
+    },
+    {
+      "id": 21,
+      "title": "Biomedical Engineer",
+      "description": "Applies engineering principles to healthcare by designing medical devices, equipment, and systems. Bridges the gap between medicine and engineering.",
+      "skills": ["engineering", "biology", "problem solving", "research", "medical devices", "programming"],
+      "traits": ["innovative", "analytical", "detail-oriented", "collaborative", "curious"],
+      "education": ["biomedical engineering", "electrical engineering", "biology"],
+      "categories": ["engineering", "healthcare", "science"]
+    },
+    {
+      "id": 22,
+      "title": "Content Creator / Digital Creator",
+      "description": "Produces engaging content for digital platforms including videos, blogs, podcasts, and social media. Builds audiences and communicates ideas creatively online.",
+      "skills": ["content creation", "storytelling", "video editing", "social media", "branding", "communication"],
+      "traits": ["creative", "expressive", "self-motivated", "adaptable", "engaging"],
+      "education": ["communications", "media", "marketing", "any field"],
+      "categories": ["media", "arts", "communications"]
+    },
+    {
+      "id": 23,
+      "title": "Economist",
+      "description": "Studies how resources are produced, distributed, and consumed. Analyses economic trends and advises governments, businesses, or research institutions on policy and strategy.",
+      "skills": ["economic analysis", "statistics", "research", "data modelling", "report writing", "critical thinking"],
+      "traits": ["analytical", "curious", "methodical", "strategic", "objective"],
+      "education": ["economics", "mathematics", "statistics", "public policy"],
+      "categories": ["social sciences", "finance", "research"]
+    },
+    {
+      "id": 24,
+      "title": "Human Resources Manager",
+      "description": "Manages recruitment, employee relations, training, and organisational culture. Ensures a productive and compliant workplace while supporting staff development.",
+      "skills": ["recruitment", "communication", "conflict resolution", "labour law", "training", "organisation"],
+      "traits": ["people-oriented", "empathetic", "organised", "discreet", "fair"],
+      "education": ["human resources", "business administration", "psychology"],
+      "categories": ["business", "social services"]
+    },
+    {
+      "id": 25,
+      "title": "Artificial Intelligence Engineer",
+      "description": "Builds AI systems including machine learning models, neural networks, and intelligent applications. Works at the intersection of data science, software engineering, and research.",
+      "skills": ["machine learning", "deep learning", "python", "mathematics", "data engineering", "research", "NLP"],
+      "traits": ["innovative", "analytical", "curious", "persistent", "systematic"],
+      "education": ["computer science", "mathematics", "data science", "AI"],
+      "categories": ["technology", "research", "engineering"]
+    }
+  ]
+}
