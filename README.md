@@ -1,4 +1,4 @@
-# 🎯 AI-Powered Career Recommendation System
+#  AI-Powered Career Recommendation System
 
 An intelligent career recommendation system that uses Natural Language Processing and 
 semantic similarity to match users with suitable career paths based on their interests, 
@@ -6,7 +6,7 @@ skills, education, and goals.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This system was developed as a Final Year Project to demonstrate the application of 
 AI and NLP techniques in career guidance. Users provide information about themselves 
@@ -15,18 +15,18 @@ suitable career paths — complete with AI-generated personalised explanations.
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🔍 NLP-powered text processing using spaCy and NLTK
-- 🧠 Semantic similarity matching using Sentence Transformers
-- 🎯 Ranks careers by match score (percentage)
-- 💬 Personalised AI explanations via Anthropic Claude API
-- 🖥️ Clean interactive web interface built with Streamlit
-- ⚡ Cached embeddings for fast repeated queries
+-  NLP-powered text processing using spaCy and NLTK
+-  Semantic similarity matching using Sentence Transformers
+-  Ranks careers by match score (percentage)
+-  Personalised AI explanations via Anthropic Claude API
+-  Clean interactive web interface built with Streamlit
+-  Cached embeddings for fast repeated queries
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -40,7 +40,7 @@ suitable career paths — complete with AI-generated personalised explanations.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 <pre>
 ai-career-recommender/
 ├── app/
@@ -58,7 +58,7 @@ ai-career-recommender/
 </pre>
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the repository
 ```bash
@@ -85,7 +85,7 @@ Or on Windows, simply double-click `launch.bat`
 
 ---
 
-## 🔑 Anthropic API Key (Optional)
+##  Anthropic API Key (Optional)
 
 The system works without an API key — it will return career matches with scores.  
 To enable personalised AI explanations, enter your Anthropic API key in the input 
@@ -95,7 +95,7 @@ Get your API key at: https://console.anthropic.com
 
 ---
 
-## 💡 How It Works
+##  How It Works
 
 1. User fills in their interests, skills, education and career goals
 2. Text is cleaned and processed through the NLP pipeline
@@ -107,7 +107,7 @@ Get your API key at: https://console.anthropic.com
 
 ---
 
-## 📊 Career Knowledge Base
+##  Career Knowledge Base
 
 The system covers 25 career categories including:
 
@@ -120,7 +120,7 @@ The system covers 25 career categories including:
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 
 - Career knowledge base is limited to 25 general career categories
 - No real-time integration with job portals or labour market data
@@ -129,7 +129,7 @@ The system covers 25 career categories including:
 
 ---
 
-## 📚 References
+##  References
 
 - Jurafsky, D. & Martin, J.H. (2023). *Speech and Language Processing*
 - Reimers, N. & Gurevych, I. (2019). *Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks*
@@ -138,12 +138,12 @@ The system covers 25 career categories including:
 
 ---
 
-## 👤 Author
+##  Author
 
 Developed by Gwam Chukwuebuka Moses  
 
 ---
 
-## 📄 License
+##  License
 
 This project is for academic purposes only.
